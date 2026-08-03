@@ -1,0 +1,59 @@
+2026-08-03 10:17:58.579 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Starting Ss0015Application using Java 21.0.11 with PID 15260 (C:\Users\ADMIN88\jvabackend\ss0015\build\classes\java\main started by ADMIN88 in C:\Users\ADMIN88\jvabackend\ss0015)
+2026-08-03 10:17:58.582 [restartedMain] INFO  c.example.ss0015.Ss0015Application - No active profile set, falling back to 1 default profile: "default"
+2026-08-03 10:18:01.621 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-08-03 10:18:01.730 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5cd32a5
+2026-08-03 10:18:01.736 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-08-03 10:18:04.174 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Started Ss0015Application in 6.544 seconds (process running for 7.636)
+2026-08-03 10:20:09.458 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-08-03 10:20:09.463 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-08-03 10:20:09.583 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Starting Ss0015Application using Java 21.0.11 with PID 15260 (C:\Users\ADMIN88\jvabackend\ss0015\build\classes\java\main started by ADMIN88 in C:\Users\ADMIN88\jvabackend\ss0015)
+2026-08-03 10:20:09.583 [restartedMain] INFO  c.example.ss0015.Ss0015Application - No active profile set, falling back to 1 default profile: "default"
+2026-08-03 10:20:10.101 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-08-03 10:20:10.128 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@7b45e2e7
+2026-08-03 10:20:10.129 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-08-03 10:20:10.577 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Started Ss0015Application in 1.046 seconds (process running for 134.038)
+2026-08-03 10:20:38.732 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-08-03 10:20:38.739 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-08-03 10:20:38.863 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Starting Ss0015Application using Java 21.0.11 with PID 15260 (C:\Users\ADMIN88\jvabackend\ss0015\build\classes\java\main started by ADMIN88 in C:\Users\ADMIN88\jvabackend\ss0015)
+2026-08-03 10:20:38.863 [restartedMain] INFO  c.example.ss0015.Ss0015Application - No active profile set, falling back to 1 default profile: "default"
+2026-08-03 10:20:39.486 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2026-08-03 10:20:39.525 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@5b7ff59f
+2026-08-03 10:20:39.525 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2026-08-03 10:20:40.268 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Started Ss0015Application in 1.437 seconds (process running for 163.731)
+2026-08-03 10:21:13.974 [http-nio-8080-exec-4] INFO  c.e.s.controllers.AuthController - Attempting login for user: g@gmail.com
+2026-08-03 10:22:04.956 [http-nio-8080-exec-5] INFO  c.e.s.controllers.AuthController - Attempting login for user: g@gmail.com
+2026-08-03 10:22:43.160 [http-nio-8080-exec-6] INFO  c.e.s.controllers.UserController - Received request to add new user: UserReq(email=g@gmail.com, password=123456, phone=0983333345, roles=[com.example.ss0015.models.entities.Role@6a2a8fc7])
+2026-08-03 10:22:43.161 [http-nio-8080-exec-6] INFO  c.e.s.m.s.impl.UserServiceImpl - Saving new User entity to database for email: g@gmail.com
+2026-08-03 10:23:55.651 [Thread-9] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+2026-08-03 10:23:55.654 [Thread-9] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+2026-08-03 10:23:55.767 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Starting Ss0015Application using Java 21.0.11 with PID 15260 (C:\Users\ADMIN88\jvabackend\ss0015\build\classes\java\main started by ADMIN88 in C:\Users\ADMIN88\jvabackend\ss0015)
+2026-08-03 10:23:55.768 [restartedMain] INFO  c.example.ss0015.Ss0015Application - No active profile set, falling back to 1 default profile: "default"
+2026-08-03 10:23:56.474 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Starting...
+2026-08-03 10:23:56.506 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@b69a88f
+2026-08-03 10:23:56.506 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Start completed.
+2026-08-03 10:23:56.897 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown initiated...
+2026-08-03 10:23:56.960 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown completed.
+2026-08-03 10:23:58.518 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Starting Ss0015Application using Java 21.0.11 with PID 15260 (C:\Users\ADMIN88\jvabackend\ss0015\build\classes\java\main started by ADMIN88 in C:\Users\ADMIN88\jvabackend\ss0015)
+2026-08-03 10:23:58.520 [restartedMain] INFO  c.example.ss0015.Ss0015Application - No active profile set, falling back to 1 default profile: "default"
+2026-08-03 10:23:58.842 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Starting...
+2026-08-03 10:23:58.872 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Added connection org.postgresql.jdbc.PgConnection@8ea2910
+2026-08-03 10:23:58.872 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Start completed.
+2026-08-03 10:23:59.365 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Started Ss0015Application in 0.884 seconds (process running for 362.827)
+2026-08-03 11:02:32.460 [Thread-13] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown initiated...
+2026-08-03 11:02:32.489 [Thread-13] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown completed.
+2026-08-03 11:02:32.702 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Starting Ss0015Application using Java 21.0.11 with PID 15260 (C:\Users\ADMIN88\jvabackend\ss0015\build\classes\java\main started by ADMIN88 in C:\Users\ADMIN88\jvabackend\ss0015)
+2026-08-03 11:02:32.703 [restartedMain] INFO  c.example.ss0015.Ss0015Application - No active profile set, falling back to 1 default profile: "default"
+2026-08-03 11:02:33.383 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Starting...
+2026-08-03 11:02:33.442 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-6 - Added connection org.postgresql.jdbc.PgConnection@46af62e5
+2026-08-03 11:02:33.443 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Start completed.
+2026-08-03 11:02:34.371 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Started Ss0015Application in 1.718 seconds (process running for 2677.832)
+2026-08-03 11:03:49.826 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Shutdown initiated...
+2026-08-03 11:03:49.828 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Shutdown completed.
+2026-08-03 11:03:55.906 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Starting Ss0015Application using Java 21.0.11 with PID 27368 (C:\Users\ADMIN88\jvabackend\ss0015\build\classes\java\main started by ADMIN88 in C:\Users\ADMIN88\jvabackend\ss0015)
+2026-08-03 11:03:55.909 [restartedMain] INFO  c.example.ss0015.Ss0015Application - No active profile set, falling back to 1 default profile: "default"
+2026-08-03 11:03:57.996 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-08-03 11:03:58.079 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@75070193
+2026-08-03 11:03:58.080 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-08-03 11:04:00.325 [restartedMain] INFO  c.example.ss0015.Ss0015Application - Started Ss0015Application in 5.375 seconds (process running for 6.415)
+2026-08-03 11:04:36.308 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-08-03 11:04:36.311 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
